@@ -50,6 +50,7 @@
 - 🎓 [online-learning-platform](https://github.com/musab-khannn/online-learning-platform): Spring Boot + Postgres + Flyway course marketplace with a React storefront
 - 🔖 [savesort-instagram-bridge](https://github.com/musab-khannn/savesort-instagram-bridge): privacy-first organizer for Instagram saves, with a Chrome extension
 - 🅿️ [nfc-smart-parking](https://github.com/musab-khannn/nfc-smart-parking): contactless parking check-in with the Web NFC API
+- ✅ [todo-list-app](https://github.com/musab-khannn/todo-list-app): vanilla JS to-do list with localStorage
 - 📱 [android-basics](https://github.com/musab-khannn/android-basics) · ☕ [java-mini-projects](https://github.com/musab-khannn/java-mini-projects) · 🌐 [web-mini-projects](https://github.com/musab-khannn/web-mini-projects)
 </details>
 
@@ -57,8 +58,8 @@
 
 ### 📈 GitHub stats
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=musab-khannn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=musab-khannn&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=musab-khannn&theme=tokyonight" alt="GitHub stats"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=musab-khannn&theme=tokyonight" alt="Repos per language"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=musab-khannn&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
