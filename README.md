@@ -1,5 +1,9 @@
-<h1 align="center">Hi, I'm Musab Khan 👋</h1>
-<h3 align="center">Full Stack Developer · building web, mobile & AI products</h3>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Hi, I'm Musab Khan: Full-Stack Developer building web, mobile and AI products"/>
+</p>
+<p align="center">
+  <img src="assets/typing.svg" width="90%" alt="Building full-stack apps with React, Node and Spring Boot · Shipping AI agents · Flutter and Android apps · Hackathon ideas into real products"/>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/musab-khan-engg/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -7,7 +11,7 @@
   <img src="https://img.shields.io/badge/🏆_Hackathon-2nd_Prize-f5a623?style=for-the-badge" alt="Hackathon 2nd Prize"/>
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ### 🚀 About me
 - 🎓 Pursuing a **B.E. in Information Technology** at **MHSSCE, Mumbai**
@@ -29,7 +33,7 @@
 **Mobile, AI & tools**
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?logo=openai&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel) ![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ### ⭐ Featured projects
 
@@ -54,7 +58,7 @@
 - 📱 [android-basics](https://github.com/musab-khannn/android-basics) · ☕ [java-mini-projects](https://github.com/musab-khannn/java-mini-projects) · 🌐 [web-mini-projects](https://github.com/musab-khannn/web-mini-projects)
 </details>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ### 📈 GitHub stats
 <p align="center">
@@ -65,6 +69,17 @@
   <img src="https://streak-stats.demolab.com?user=musab-khannn&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
----
+### 🐍 Contribution snake
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/musab-khannn/musab-khannn/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/musab-khannn/musab-khannn/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/musab-khannn/musab-khannn/output/github-snake.svg" alt="Snake eating my contribution graph"/>
+  </picture>
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 <p align="center"><i>Open to internships and full-time roles in full-stack and AI engineering. Let's connect on <a href="https://www.linkedin.com/in/musab-khan-engg/">LinkedIn</a>!</i></p>
+
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for stopping by"/></p>

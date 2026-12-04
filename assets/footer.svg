@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Thanks for visiting!">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#70a5fd"/><stop offset="1" stop-color="#bf91f3"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bf91f3"/><stop offset="1" stop-color="#38bdae"/></linearGradient>
+    <clipPath id="c"><rect width="1200" height="150" rx="0"/></clipPath>
+  </defs>
+  <style>
+    .w1 { animation: slide 9s linear infinite; }
+    .w2 { animation: slide 14s linear infinite reverse; }
+    .w3 { animation: slide 6s linear infinite; }
+    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-600px); } }
+    .thanks { font: 700 26px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+    .fade { opacity: 0; animation: fade 1.2s ease 0.4s forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#c)">
+    <path class="w2" d="M0 70 Q150.0 60 300.0 70 Q450.0 80 600.0 70 Q750.0 60 900.0 70 Q1050.0 80 1200.0 70 Q1350.0 60 1500.0 70 Q1650.0 80 1800.0 70 Q1950.0 60 2100.0 70 Q2250.0 80 2400.0 70 L2400 150 L0 150 Z" fill="url(#g2)" opacity="0.35"/>
+    <path class="w1" d="M0 85 Q150.0 71 300.0 85 Q450.0 99 600.0 85 Q750.0 71 900.0 85 Q1050.0 99 1200.0 85 Q1350.0 71 1500.0 85 Q1650.0 99 1800.0 85 Q1950.0 71 2100.0 85 Q2250.0 99 2400.0 85 L2400 150 L0 150 Z" fill="url(#g1)" opacity="0.55"/>
+    <path class="w3" d="M0 100 Q150.0 92 300.0 100 Q450.0 108 600.0 100 Q750.0 92 900.0 100 Q1050.0 108 1200.0 100 Q1350.0 92 1500.0 100 Q1650.0 108 1800.0 100 Q1950.0 92 2100.0 100 Q2250.0 108 2400.0 100 L2400 150 L0 150 Z" fill="url(#g1)" opacity="0.9"/>
+  </g>
+  <text class="thanks fade" x="600" y="132" text-anchor="middle">Thanks for stopping by ✨</text>
+</svg>

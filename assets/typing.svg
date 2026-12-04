@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Building full-stack apps with React, Node &amp; Spring Boot / Shipping AI agents that search, reason and cite / Making Flutter &amp; Android apps people enjoy / Turning hackathon ideas into real products / Always a learner. Currently: LLM apps &amp; agent security">
+  <defs>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#70a5fd"/><stop offset="0.5" stop-color="#bf91f3"/><stop offset="1" stop-color="#38bdae"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .line { font: 600 22px 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; fill: url(#txt); }
+    .blink { animation: blink 0.9s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    
+    @keyframes t0 {
+      0% { transform: scaleX(0); animation-timing-function: steps(55, end); }
+      8.000% { transform: scaleX(1); }
+      16.800% { transform: scaleX(1); animation-timing-function: steps(55, end); }
+      19.200% { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+    @keyframes c0 {
+      0% { transform: translateX(0); opacity: 1; animation-timing-function: steps(55, end); }
+      8.000% { transform: translateX(726.0px); opacity: 1; }
+      16.800% { transform: translateX(726.0px); opacity: 1; animation-timing-function: steps(55, end); }
+      19.200% { transform: translateX(0); opacity: 1; }
+      19.960% { transform: translateX(0); opacity: 1; }
+      20.000% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .m0 { animation: t0 25.0s 0.0s infinite; }
+    .k0 { animation: c0 25.0s 0.0s infinite; }
+    @keyframes t1 {
+      0% { transform: scaleX(0); animation-timing-function: steps(47, end); }
+      8.000% { transform: scaleX(1); }
+      16.800% { transform: scaleX(1); animation-timing-function: steps(47, end); }
+      19.200% { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+    @keyframes c1 {
+      0% { transform: translateX(0); opacity: 1; animation-timing-function: steps(47, end); }
+      8.000% { transform: translateX(620.4px); opacity: 1; }
+      16.800% { transform: translateX(620.4px); opacity: 1; animation-timing-function: steps(47, end); }
+      19.200% { transform: translateX(0); opacity: 1; }
+      19.960% { transform: translateX(0); opacity: 1; }
+      20.000% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .m1 { animation: t1 25.0s 5.0s infinite; }
+    .k1 { animation: c1 25.0s 5.0s infinite; }
+    @keyframes t2 {
+      0% { transform: scaleX(0); animation-timing-function: steps(42, end); }
+      8.000% { transform: scaleX(1); }
+      16.800% { transform: scaleX(1); animation-timing-function: steps(42, end); }
+      19.200% { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+    @keyframes c2 {
+      0% { transform: translateX(0); opacity: 1; animation-timing-function: steps(42, end); }
+      8.000% { transform: translateX(554.4px); opacity: 1; }
+      16.800% { transform: translateX(554.4px); opacity: 1; animation-timing-function: steps(42, end); }
+      19.200% { transform: translateX(0); opacity: 1; }
+      19.960% { transform: translateX(0); opacity: 1; }
+      20.000% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .m2 { animation: t2 25.0s 10.0s infinite; }
+    .k2 { animation: c2 25.0s 10.0s infinite; }
+    @keyframes t3 {
+      0% { transform: scaleX(0); animation-timing-function: steps(42, end); }
+      8.000% { transform: scaleX(1); }
+      16.800% { transform: scaleX(1); animation-timing-function: steps(42, end); }
+      19.200% { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+    @keyframes c3 {
+      0% { transform: translateX(0); opacity: 1; animation-timing-function: steps(42, end); }
+      8.000% { transform: translateX(554.4px); opacity: 1; }
+      16.800% { transform: translateX(554.4px); opacity: 1; animation-timing-function: steps(42, end); }
+      19.200% { transform: translateX(0); opacity: 1; }
+      19.960% { transform: translateX(0); opacity: 1; }
+      20.000% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .m3 { animation: t3 25.0s 15.0s infinite; }
+    .k3 { animation: c3 25.0s 15.0s infinite; }
+    @keyframes t4 {
+      0% { transform: scaleX(0); animation-timing-function: steps(54, end); }
+      8.000% { transform: scaleX(1); }
+      16.800% { transform: scaleX(1); animation-timing-function: steps(54, end); }
+      19.200% { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+    @keyframes c4 {
+      0% { transform: translateX(0); opacity: 1; animation-timing-function: steps(54, end); }
+      8.000% { transform: translateX(712.8px); opacity: 1; }
+      16.800% { transform: translateX(712.8px); opacity: 1; animation-timing-function: steps(54, end); }
+      19.200% { transform: translateX(0); opacity: 1; }
+      19.960% { transform: translateX(0); opacity: 1; }
+      20.000% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .m4 { animation: t4 25.0s 20.0s infinite; }
+    .k4 { animation: c4 25.0s 20.0s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  
+  <clipPath id="clip0"><rect class="m0" x="87.0" y="0" width="728.0" height="56" style="transform-origin:87.0px 0;transform:scaleX(0)"/></clipPath>
+  <text x="87.0" y="36" class="line" textLength="726.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip0)">Building full-stack apps with React, Node &amp; Spring Boot</text>
+  <g class="k0" style="opacity:0"><rect x="88.0" y="14" width="3" height="28" rx="1" fill="#38bdae" class="blink"/></g>
+  <clipPath id="clip1"><rect class="m1" x="139.8" y="0" width="622.4" height="56" style="transform-origin:139.8px 0;transform:scaleX(0)"/></clipPath>
+  <text x="139.8" y="36" class="line" textLength="620.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip1)">Shipping AI agents that search, reason and cite</text>
+  <g class="k1" style="opacity:0"><rect x="140.8" y="14" width="3" height="28" rx="1" fill="#38bdae" class="blink"/></g>
+  <clipPath id="clip2"><rect class="m2" x="172.8" y="0" width="556.4" height="56" style="transform-origin:172.8px 0;transform:scaleX(0)"/></clipPath>
+  <text x="172.8" y="36" class="line" textLength="554.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip2)">Making Flutter &amp; Android apps people enjoy</text>
+  <g class="k2" style="opacity:0"><rect x="173.8" y="14" width="3" height="28" rx="1" fill="#38bdae" class="blink"/></g>
+  <clipPath id="clip3"><rect class="m3" x="172.8" y="0" width="556.4" height="56" style="transform-origin:172.8px 0;transform:scaleX(0)"/></clipPath>
+  <text x="172.8" y="36" class="line" textLength="554.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip3)">Turning hackathon ideas into real products</text>
+  <g class="k3" style="opacity:0"><rect x="173.8" y="14" width="3" height="28" rx="1" fill="#38bdae" class="blink"/></g>
+  <clipPath id="clip4"><rect class="m4" x="93.6" y="0" width="714.8" height="56" style="transform-origin:93.6px 0;transform:scaleX(0)"/></clipPath>
+  <text x="93.6" y="36" class="line" textLength="712.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip4)">Always a learner. Currently: LLM apps &amp; agent security</text>
+  <g class="k4" style="opacity:0"><rect x="94.6" y="14" width="3" height="28" rx="1" fill="#38bdae" class="blink"/></g>
+</svg>
