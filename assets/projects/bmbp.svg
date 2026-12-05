@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="236" viewBox="0 0 600 236" role="img" aria-label="BMBP: Bulk Message Broadcast: Personalised bulk email and SMS from a CSV, using an Android phone over ADB as a free SMS gateway instead of a paid API.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b2e"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#70a5fd" stop-opacity="0.9"/><stop offset="0.5" stop-color="#70a5fd" stop-opacity="0.15"/><stop offset="1" stop-color="#70a5fd" stop-opacity="0.6"/></linearGradient>
+    <filter id="blur" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1000" height="640"><feGaussianBlur stdDeviation="40"/></filter>
+    <clipPath id="card"><rect width="600" height="236" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .glow { animation: drift 12s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    @keyframes drift { from { transform: translate(0, 0) scale(1); } to { transform: translate(-90px, 30px) scale(1.2); } }
+    .scan { animation: scan 7s linear 1.84s infinite; transform: translateX(-200px); }
+    @keyframes scan { from { transform: translateX(-200px); } to { transform: translateX(900px); } }
+    .rise { opacity: 0; animation: rise 0.8s cubic-bezier(.2,.7,.2,1) 0.84s forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .rank { font: 800 76px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #70a5fd; fill-opacity: 0.13; }
+    .badge { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #70a5fd; }
+    .title { font: 800 27px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #f0f6fc; letter-spacing: -0.3px; }
+    .txt { font: 400 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #9da7b3; }
+    .chip { font: 600 12px 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; fill: #e6edf3; }
+    .go { font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #70a5fd; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="600" height="236" fill="url(#bg)"/>
+    <circle class="glow" cx="520" cy="40" r="110" fill="#70a5fd" opacity="0.22" filter="url(#blur)"/>
+    <g transform="skewX(-20)"><rect class="scan" x="0" y="-20" width="90" height="276" fill="#ffffff" opacity="0.035"/></g>
+    <text class="rank" x="576" y="84" text-anchor="end">07</text>
+  </g>
+  <g class="rise">
+    <rect x="28" y="24" width="178.0" height="28" rx="14" fill="#70a5fd" fill-opacity="0.12" stroke="#70a5fd" stroke-opacity="0.5"/>
+    <text class="badge" x="117.0" y="43" text-anchor="middle">🎓 Final-year project</text>
+    <text class="title" x="28" y="92">BMBP: Bulk Message Broadcast</text>
+    <text class="txt" x="28" y="122">Personalised bulk email and SMS from a CSV, using an Android phone</text><text class="txt" x="28" y="144">over ADB as a free SMS gateway instead of a paid API.</text>
+    <rect x="28" y="190" width="44.2" height="26" rx="13" fill="#70a5fd" fill-opacity="0.12" stroke="#70a5fd" stroke-opacity="0.45"/><text class="chip" x="50.1" y="207" text-anchor="middle">PHP</text><rect x="80.2" y="190" width="59.0" height="26" rx="13" fill="#70a5fd" fill-opacity="0.12" stroke="#70a5fd" stroke-opacity="0.45"/><text class="chip" x="109.7" y="207" text-anchor="middle">MySQL</text><rect x="147.2" y="190" width="66.4" height="26" rx="13" fill="#70a5fd" fill-opacity="0.12" stroke="#70a5fd" stroke-opacity="0.45"/><text class="chip" x="180.4" y="207" text-anchor="middle">Python</text><rect x="221.6" y="190" width="44.2" height="26" rx="13" fill="#70a5fd" fill-opacity="0.12" stroke="#70a5fd" stroke-opacity="0.45"/><text class="chip" x="243.7" y="207" text-anchor="middle">ADB</text>
+    <text class="go" x="572" y="208" text-anchor="end">View repo →</text>
+  </g>
+  <rect x="1" y="1" width="598" height="234" rx="17" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>

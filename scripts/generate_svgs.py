@@ -251,8 +251,110 @@ def footer():
 """
 
 
+# ---------------------------------------------------------------- project cards
+GOLD, ORANGE = "#f5c451", "#f59e5b"
+
+# Ranked by importance: the order here is the order on the profile.
+PROJECTS = [
+    dict(slug="pratyaksh", title="Pratyaksh", badge="🏆 Smart India Hackathon 2026", accent=GOLD,
+         text="AI risk engine and independent verification layer for MP development-fund works: anomaly detection, geo-fenced citizen photo checks and inspector route planning.",
+         tags=["React", "FastAPI", "scikit-learn", "PostgreSQL"]),
+    dict(slug="mplads-ai", title="MPLADS AI", badge="🏆 Smart India Hackathon 2026", accent=ORANGE,
+         text="Project-lifecycle intelligence for the MPLADS scheme: an interactive 543-constituency map, LLM-written findings in under a second and an Expo mobile app.",
+         tags=["React", "TypeScript", "FastAPI", "Expo", "Groq"]),
+    dict(slug="ai-builds-my-website", title="AI Builds My Website", badge="✨ Generative AI", accent=PINK,
+         text="Turns a business's links, files and Google listing into a website with Gemini. A FactGuard flags any claim it can't back with a real fact, so it never invents details.",
+         tags=["Laravel", "MySQL", "Gemini"]),
+    dict(slug="agent-passport", title="AgentPassport", badge="🛡️ AI agent security", accent=PURPLE,
+         text="Identity, least-privilege permissions and a tamper-evident audit trail for AI agents. Watch it block unauthorized tool calls live, mid-conversation.",
+         tags=["React 19", "Vite", "OpenAI tool calling"]),
+    dict(slug="ai-web-agent", title="AI Web Agent", badge="🤖 Autonomous agent", accent=BLUE,
+         text="A ReAct research agent that plans, searches, reads and cross-checks the web, then answers with citations while every thought streams into a live log.",
+         tags=["Next.js", "TypeScript", "Supabase", "OpenRouter"]),
+    dict(slug="udyam-saathi", title="Udyam Saathi", badge="🌾 Social impact", accent=TEAL,
+         text="AI business advisor for rural micro-entrepreneurs in India: assesses the idea, works out loans and repayments, and explains it all in English, Hindi, Marathi or Urdu.",
+         tags=["Node.js", "Groq LLM", "i18n"]),
+    dict(slug="bmbp", title="BMBP: Bulk Message Broadcast", badge="🎓 Final-year project", accent=BLUE,
+         text="Personalised bulk email and SMS from a CSV, using an Android phone over ADB as a free SMS gateway instead of a paid API.",
+         tags=["PHP", "MySQL", "Python", "ADB"]),
+    dict(slug="mindsparks", title="MindSparks", badge="💙 Accessibility", accent=PINK,
+         text="Adaptive brain-training games for seniors, built from their own family photos, in English, Hindi and Marathi with speech in and out.",
+         tags=["React", "Express", "Web Speech"]),
+]
+
+
+def wrap(text, width):
+    lines, line = [], ""
+    for word in text.split():
+        if line and len(line) + 1 + len(word) > width:
+            lines.append(line)
+            line = word
+        else:
+            line = f"{line} {word}".strip()
+    return lines + [line]
+
+
+def project_card(rank, p):
+    w, h = 600, 236
+    a = p["accent"]
+    lines = wrap(p["text"], 66)
+    assert len(lines) <= 3, (p["title"], lines)
+    text = "".join(f'<text class="txt" x="28" y="{122 + i * 22}">{escape(l)}</text>' for i, l in enumerate(lines))
+    chips, x = [], 28
+    for tag in p["tags"]:
+        cw = len(tag) * 7.4 + 22
+        chips.append(f'<rect x="{x}" y="190" width="{cw:.1f}" height="26" rx="13" fill="{a}" fill-opacity="0.12" stroke="{a}" stroke-opacity="0.45"/>'
+                     f'<text class="chip" x="{x + cw / 2:.1f}" y="207" text-anchor="middle">{escape(tag)}</text>')
+        x += cw + 8
+    badge_w = len(p["badge"]) * 7.6 + 26
+    delay = 0.12 * rank
+    return f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(p['title'])}: {escape(p['text'])}">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b2e"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{a}" stop-opacity="0.9"/><stop offset="0.5" stop-color="{a}" stop-opacity="0.15"/><stop offset="1" stop-color="{a}" stop-opacity="0.6"/></linearGradient>
+    <filter id="blur" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1000" height="640"><feGaussianBlur stdDeviation="40"/></filter>
+    <clipPath id="card"><rect width="{w}" height="{h}" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .glow {{ animation: drift 12s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }}
+    @keyframes drift {{ from {{ transform: translate(0, 0) scale(1); }} to {{ transform: translate(-90px, 30px) scale(1.2); }} }}
+    .scan {{ animation: scan 7s linear {delay + 1:.2f}s infinite; transform: translateX(-200px); }}
+    @keyframes scan {{ from {{ transform: translateX(-200px); }} to {{ transform: translateX(900px); }} }}
+    .rise {{ opacity: 0; animation: rise 0.8s cubic-bezier(.2,.7,.2,1) {delay:.2f}s forwards; }}
+    @keyframes rise {{ from {{ opacity: 0; transform: translateY(12px); }} to {{ opacity: 1; transform: translateY(0); }} }}
+    .rank {{ font: 800 76px {FONT}; fill: {a}; fill-opacity: 0.13; }}
+    .badge {{ font: 700 13px {FONT}; fill: {a}; }}
+    .title {{ font: 800 27px {FONT}; fill: #f0f6fc; letter-spacing: -0.3px; }}
+    .txt {{ font: 400 15px {FONT}; fill: #9da7b3; }}
+    .chip {{ font: 600 12px {MONO}; fill: #e6edf3; }}
+    .go {{ font: 700 14px {FONT}; fill: {a}; }}
+    {REDUCED}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="{w}" height="{h}" fill="url(#bg)"/>
+    <circle class="glow" cx="520" cy="40" r="110" fill="{a}" opacity="0.22" filter="url(#blur)"/>
+    <g transform="skewX(-20)"><rect class="scan" x="0" y="-20" width="90" height="{h + 40}" fill="#ffffff" opacity="0.035"/></g>
+    <text class="rank" x="{w - 24}" y="84" text-anchor="end">{rank:02d}</text>
+  </g>
+  <g class="rise">
+    <rect x="28" y="24" width="{badge_w:.1f}" height="28" rx="14" fill="{a}" fill-opacity="0.12" stroke="{a}" stroke-opacity="0.5"/>
+    <text class="badge" x="{28 + badge_w / 2:.1f}" y="43" text-anchor="middle">{escape(p['badge'])}</text>
+    <text class="title" x="28" y="92">{escape(p['title'])}</text>
+    {text}
+    {''.join(chips)}
+    <text class="go" x="{w - 28}" y="208" text-anchor="end">View repo →</text>
+  </g>
+  <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="17" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>
+"""
+
+
 write("header.svg", header())
 write("typing.svg", typing())
 write("divider.svg", divider())
 write("footer.svg", footer())
+os.makedirs(os.path.join(OUT, "projects"), exist_ok=True)
+for rank, project in enumerate(PROJECTS, 1):
+    write(os.path.join("projects", project["slug"] + ".svg"), project_card(rank, project))
 print("wrote", sorted(os.listdir(OUT)))

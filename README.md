@@ -11,6 +11,10 @@
   <img src="https://img.shields.io/badge/🏆_Hackathon-2nd_Prize-f5a623?style=for-the-badge" alt="Hackathon 2nd Prize"/>
 </p>
 
+<p align="center">
+  <a href="https://github.com/musab-khannn/ai-resume-analyzer"><img src="https://img.shields.io/badge/🚧_Building_in_public-a_new_milestone_every_day-38bdae?style=flat-square" alt="Building in public: a new milestone every day"/></a>
+</p>
+
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ### 🚀 About me
@@ -36,27 +40,38 @@
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ### ⭐ Featured projects
+<sub>Ranked by impact. Click a card to open the repo.</sub>
 
-| Project | What it is | Stack |
-|---|---|---|
-| 🏛️ **[Pratyaksh](https://github.com/musab-khannn/pratyaksh-mplads-intelligence)** | SIH 2026 · AI risk engine and independent verification layer for MP development-fund works | React · FastAPI · scikit-learn · PostgreSQL |
-| 📊 **[MPLADS AI](https://github.com/musab-khannn/mplads-ai)** | SIH 2026 · project-lifecycle intelligence with an interactive 543-constituency map and a mobile app | React · TypeScript · FastAPI · Expo |
-| 🛂 **[AgentPassport](https://github.com/musab-khannn/agent-passport)** | Identity, least-privilege permissions and a tamper-evident audit trail for AI agents; blocks unauthorized tool calls live | React · OpenAI tool calling |
-| 🤖 **[AI Web Agent](https://github.com/musab-khannn/ai-web-agent)** | Autonomous ReAct research agent that searches, reads and cites the web | Next.js · TypeScript · Supabase |
-| 🧑‍🌾 **[Udyam Saathi](https://github.com/musab-khannn/udyam-saathi)** | Multilingual AI business advisor for rural micro-entrepreneurs | Node.js · Groq LLM |
-| 📩 **[BMBP](https://github.com/musab-khannn/bmbp-bulk-message-broadcast)** | Final-year project · bulk email + SMS from a CSV, using an Android phone as a free SMS gateway | PHP · MySQL · Python · ADB |
-| 🧠 **[MindSparks](https://github.com/musab-khannn/mindsparks)** | Adaptive brain-training games for seniors, using their own family photos | React · Express |
-| 🎓 **[Student Management System](https://github.com/musab-khannn/student-management-system)** | MERN CRUD with server-side search, filter, sort, pagination and analytics | MongoDB · Express · React · Node |
+<p align="center">
+  <a href="https://github.com/musab-khannn/pratyaksh-mplads-intelligence"><img src="assets/projects/pratyaksh.svg" width="49%" alt="Pratyaksh: SIH 2026 AI risk engine for MPLADS works"/></a>
+  <a href="https://github.com/musab-khannn/mplads-ai"><img src="assets/projects/mplads-ai.svg" width="49%" alt="MPLADS AI: SIH 2026 project-lifecycle intelligence"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/musab-khannn/ai-builds-my-website"><img src="assets/projects/ai-builds-my-website.svg" width="49%" alt="AI Builds My Website: Gemini website builder that never invents facts"/></a>
+  <a href="https://github.com/musab-khannn/agent-passport"><img src="assets/projects/agent-passport.svg" width="49%" alt="AgentPassport: identity, permissions and audit for AI agents"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/musab-khannn/ai-web-agent"><img src="assets/projects/ai-web-agent.svg" width="49%" alt="AI Web Agent: autonomous ReAct research agent"/></a>
+  <a href="https://github.com/musab-khannn/udyam-saathi"><img src="assets/projects/udyam-saathi.svg" width="49%" alt="Udyam Saathi: multilingual AI business advisor"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/musab-khannn/bmbp-bulk-message-broadcast"><img src="assets/projects/bmbp.svg" width="49%" alt="BMBP: bulk email and SMS broadcast platform"/></a>
+  <a href="https://github.com/musab-khannn/mindsparks"><img src="assets/projects/mindsparks.svg" width="49%" alt="MindSparks: adaptive cognitive games for seniors"/></a>
+</p>
 
 <details>
 <summary><b>More projects</b></summary>
 
-- 🎓 [online-learning-platform](https://github.com/musab-khannn/online-learning-platform): Spring Boot + Postgres + Flyway course marketplace with a React storefront
-- 🔖 [savesort-instagram-bridge](https://github.com/musab-khannn/savesort-instagram-bridge): privacy-first organizer for Instagram saves, with a Chrome extension
-- 🅿️ [nfc-smart-parking](https://github.com/musab-khannn/nfc-smart-parking): contactless parking check-in with the Web NFC API
-- ✅ [todo-list-app](https://github.com/musab-khannn/todo-list-app): vanilla JS to-do list with localStorage
-- 📱 [android-basics](https://github.com/musab-khannn/android-basics) · ☕ [java-mini-projects](https://github.com/musab-khannn/java-mini-projects) · 🌐 [web-mini-projects](https://github.com/musab-khannn/web-mini-projects)
+- 🚧 [ai-resume-analyzer](https://github.com/musab-khannn/ai-resume-analyzer): scores a resume against a job description with skill matching, TF-IDF similarity and AI suggestions (FastAPI + Next.js). **Being built in public, one milestone a day.**
+- 🎓 [online-learning-platform](https://github.com/musab-khannn/online-learning-platform): Spring Boot 3 + PostgreSQL + Flyway course marketplace with a React + TypeScript storefront
+- 🗂️ [student-management-system](https://github.com/musab-khannn/student-management-system): MERN CRUD with server-side search, filter, sort, pagination and an analytics dashboard
+- 🔖 [savesort-instagram-bridge](https://github.com/musab-khannn/savesort-instagram-bridge): privacy-first organizer for Instagram saves, with a Manifest V3 Chrome extension
+- 🅿️ [nfc-smart-parking](https://github.com/musab-khannn/nfc-smart-parking): contactless parking check-in/out with the Web NFC API
+- 📱 [android-basics](https://github.com/musab-khannn/android-basics) · ☕ [java-mini-projects](https://github.com/musab-khannn/java-mini-projects) · 🌐 [web-mini-projects](https://github.com/musab-khannn/web-mini-projects) · ✅ [todo-list-app](https://github.com/musab-khannn/todo-list-app)
 </details>
+
+### 🌍 Open source
+- 📘 **Solus Linux docs:** [getsolus/help-center-docs#761](https://github.com/getsolus/help-center-docs/pull/761) documents the now-mandatory license-file step and the `monitoring.yaml` file in the "Creating a New Package" guide
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
